@@ -1,0 +1,40 @@
+{
+  "header": {
+    "menu": "Menu",
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "blog": "Blog",
+    "callNow": "Call Us Now",
+    "menuToggle": "Open Menu"
+  },
+  "home": {
+    "hero": {
+      "badge": "Premium Service",
+      "title": "Discover the Future of <accent>Digital Innovation</accent> with Us",
+      "subtitle": "We provide advanced solutions to transform your business and achieve your digital goals efficiently and creatively. Join thousands of satisfied clients worldwide.",
+      "phonePlaceholder": "Enter your phone number",
+      "sendNow": "Send Now",
+      "sending": "Sending...",
+      "phoneRequired": "Phone number is required",
+      "invalidPhone": "Invalid phone number",
+      "success": "Sent successfully!",
+      "happyClients": "10K+ Happy Clients",
+      "rating": "4.9/5 Rating"
+    },
+    "MarketingHero": {
+      "imageAlt": "Marketing image for Grounds platform",
+      "badge": "Marketing Campaigns",
+      "title": "We Take Your Brand\nTo the Most Influential Places",
+      "description": "We design fully integrated marketing campaigns that combine creativity and data to ensure the highest engagement rates and reach your target audience at the right time.",
+      "cta": "Contact Us",
+      "learnMore": "Learn More",
+      "stat1Value": "+120",
+      "stat1Label": "Active Clients",
+      "stat2Value": "98%",
+      "stat2Label": "Customer Satisfaction",
+      "stat3Value": "+500",
+      "stat3Label": "Successful Campaigns"
+    }
+  }
+}
